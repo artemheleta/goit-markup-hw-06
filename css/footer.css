@@ -1,0 +1,133 @@
+.footer {
+  background-color: #2e2f42;
+}
+
+.footer-container {
+  display: flex;
+}
+
+.footer-logo {
+  font-family: 'Raleway', sans-serif;
+  display: inline-block;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #f4f4fd;
+  text-decoration: none;
+}
+
+.footer-slogan {
+  color: #f4f4fd;
+  max-width: 264px;
+  margin-top: 16px;
+}
+
+.footer-left {
+  margin-right: 120px;
+}
+
+.footer-socials-title {
+  color: #fff;
+  font-weight: 500;
+}
+
+.footer-icon-link {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  border-radius: 40px;
+  width: 40px;
+  height: 40px;
+  background: #4d5ae5;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-icon {
+  color: #f4f4fd;
+}
+
+.footer-icon-link:hover,
+.footer-icon-link:focus {
+  background-color: #31d0aa;
+}
+
+.footer-socials-list {
+  display: flex;
+  gap: 16px;
+  padding: 0;
+  margin-top: 16px;
+}
+
+.footer-subscribe {
+  margin-left: auto;
+}
+
+.footer-subscription-title {
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer-form {
+  display: flex;
+}
+
+.footer-form-field {
+}
+
+.footer-form-input {
+  border: 1px solid;
+  border-color: #fff;
+  color: #fff;
+  border-radius: 4px;
+  padding: 8px 16px;
+  width: 264px;
+  height: 40px;
+  background-color: transparent;
+  outline: transparent;
+  margin-right: 24px;
+  font-size: 12px;
+  line-height: 1.17;
+  color: #fff;
+  letter-spacing: 0.04em;
+
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-form-input::placeholder {
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.footer-form-input:focus,
+.footer-form-input:focus-visible {
+  border-color: #31d0aa;
+}
+
+.footer-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  border-radius: 4px;
+  padding: 8px 24px;
+  max-width: 165px;
+  background-color: #4d5ae5;
+  border: none;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-btn:hover,
+.footer-btn:focus {
+  background-color: #31d0aa;
+}
+
+.send-icon {
+}
