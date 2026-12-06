@@ -26,6 +26,11 @@
         <a class="header-logo" href="./index.html"
           ><span class="accent">Web</span>Studio</a
         >
+        <button type="button" class="mobile-menu-btn">
+          <svg class="mobile-menu-btn-icon" width="24" height="24">
+            <use href="./images/icons.svg#burger-menu"></use>
+          </svg>
+        </button>
         <nav class="main-nav">
           <ul class="header-nav">
             <li>
@@ -53,7 +58,7 @@
     </header>
     <main>
       <!-- Hero section -->
-      <section class="hero section hide" id="hero">
+      <section class="hero section" id="hero">
         <div class="container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
           <button class="hero-btn" type="button">Order Service</button>
@@ -485,6 +490,76 @@
       </div>
     </footer>
 
+    <!-- Mobile menu -->
+    <div class="mobile-menu">
+      <div class="mobile-menu-container">
+        <button class="mobile-menu-btn">
+          <svg class="mobile-menu-btn-icon" width="8" height="8">
+            <use href="./images/icons.svg#close"></use>
+          </svg>
+        </button>
+        <ul class="mobile-menu-list">
+          <li class="mobile-menu-item">
+            <a class="mobile-menu-link active" href="#">Features</a>
+          </li>
+          <li class="mobile-menu-item">
+            <a class="mobile-menu-link" href="#">Team</a>
+          </li>
+          <li class="mobile-menu-item">
+            <a class="mobile-menu-link" href="#">Portfolio</a>
+          </li>
+        </ul>
+        <div class="mobile-menu-bot">
+          <address>
+            <ul class="mobile-menu-address">
+              <li>
+                <a class="mobile-menu-address-item" href="tel:+110001111111"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+              <li>
+                <a
+                  class="mobile-menu-address-item"
+                  href="mailto:info@devstudio.com"
+                  >info@devstudio.com</a
+                >
+              </li>
+            </ul>
+          </address>
+
+          <ul class="mobile-menu-socials-list">
+            <li>
+              <a href="" class="mobile-menu-icon-link">
+                <svg class="mobile-menu-icon" width="24" height="24">
+                  <use href="./images/icons.svg#instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="mobile-menu-icon-link">
+                <svg class="mobile-menu-icon" width="24" height="24">
+                  <use href="./images/icons.svg#twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="mobile-menu-icon-link">
+                <svg class="mobile-menu-icon" width="24" height="24">
+                  <use href="./images/icons.svg#facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="" class="mobile-menu-icon-link">
+                <svg class="mobile-menu-icon" width="24" height="24">
+                  <use href="./images/icons.svg#linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
     <!-- Modal window -->
     <div id="modal" class="backdrop">
       <div class="modal">
