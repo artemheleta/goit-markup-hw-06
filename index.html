@@ -66,7 +66,7 @@
       </section>
 
       <!-- Features section -->
-      <section class="features section hide" id="features">
+      <section class="features section" id="features">
         <div class="container">
           <h2 class="features-title sr-only">Our features</h2>
           <ul class="features-list">
@@ -123,12 +123,13 @@
       </section>
 
       <!-- Team section -->
-      <section class="team section hide" id="team">
+      <section class="team section" id="team">
         <div class="container">
           <h2 class="team-title">Our Team</h2>
           <ul class="team-list">
             <li class="team-list-item">
               <img
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 src="./images/team-1.jpg"
                 alt="Mark Guerrero`s photo"
                 width="264"
@@ -171,6 +172,7 @@
             </li>
             <li class="team-list-item">
               <img
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 src="./images/team-2.jpg"
                 alt="Tom Ford`s photo"
                 width="264"
@@ -213,6 +215,7 @@
             </li>
             <li class="team-list-item">
               <img
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 src="./images/team-3.jpg"
                 alt="Camila Garcia`s photo"
                 width="264"
@@ -255,6 +258,7 @@
             </li>
             <li class="team-list-item">
               <img
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 src="./images/team-4.jpg"
                 alt="Daniel Wilson`s photo"
                 width="264"
@@ -300,13 +304,17 @@
       </section>
 
       <!-- Portfolio section -->
-      <section class="portfolio section hide" id="portfolio">
+      <section class="portfolio section" id="portfolio">
         <div class="container">
           <h2 class="portfolio-title">Our Portfolio</h2>
           <ul class="portfolio-list">
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
                 <img
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   src="./images/portfolio-1.jpg"
                   alt="Banking app image"
                   width="360"
@@ -326,6 +334,10 @@
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
                 <img
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   src="./images/portfolio-2.jpg"
                   alt="Cashless Payment image"
                   width="360"
@@ -345,6 +357,10 @@
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
                 <img
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   src="./images/portfolio-3.jpg"
                   alt="Meditation App image"
                   width="360"
@@ -364,6 +380,10 @@
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
                 <img
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   src="./images/portfolio-4.jpg"
                   alt="Taxi Service image"
                   width="360"
@@ -383,6 +403,10 @@
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
                 <img
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   src="./images/portfolio-5.jpg"
                   alt="Screen Illustrations image"
                   width="360"
@@ -402,6 +426,10 @@
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
                 <img
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   src="./images/portfolio-6.jpg"
                   alt="Online Courses image"
                   width="360"
@@ -424,7 +452,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer hide" id="footer">
+    <footer class="footer" id="footer">
       <div class="container footer-container">
         <div class="footer-left">
           <a class="footer-logo" href="./index.html"
@@ -641,16 +669,17 @@
                   <use href="./images/icons.svg#check-mark"></use>
                 </svg>
               </span>
-
-              I accept the terms and conditions of the
-              <a
-                class="modal-form-link"
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Privacy Policy
-              </a>
+              <span>
+                I accept the terms and conditions of the
+                <a
+                  class="modal-form-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Privacy Policy
+                </a>
+              </span>
             </label>
           </div>
 

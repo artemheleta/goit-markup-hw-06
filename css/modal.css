@@ -27,17 +27,26 @@
   left: 50%;
   transform: translateX(-50%) translateY(-50%);
 
-  max-width: 408px;
+  max-width: 288px;
   width: 100%;
-  min-height: 582px;
+  max-height: 619px;
   border-radius: 4px;
-  padding: 72px 24px 24px;
+  padding: 72px 16px 24px;
 
   box-shadow:
     0 1px 1px 0 rgba(0, 0, 0, 0.14),
     0 1px 3px 0 rgba(0, 0, 0, 0.12),
     0 2px 1px 0 rgba(0, 0, 0, 0.2);
   background-color: #fcfcfc;
+}
+
+@media only screen and (min-width: 768px) {
+  .modal {
+    max-width: 408px;
+    width: 100%;
+    max-height: 582px;
+    padding: 72px 24px 24px;
+  }
 }
 
 .modal-btn {
@@ -181,6 +190,8 @@
 }
 
 .modal-form-policy {
+  display: flex;
+  align-items: center;
   font-size: 12px;
   line-height: 1.17;
   letter-spacing: 0.04em;
@@ -191,6 +202,7 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
+  flex-shrink: 0;
 
   width: 16px;
   height: 16px;

@@ -1,5 +1,12 @@
 .team {
   background-color: #f4f4fd;
+  padding: 96px 0;
+}
+
+@media only screen and (min-width: 1158px) {
+  .team {
+    padding: 120px 0;
+  }
 }
 
 .team-title {
@@ -13,14 +20,24 @@
 
 .team-list {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
   gap: 24px;
+}
+
+@media only screen and (min-width: 768px) {
+  .team-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 64px 24px;
+  }
 }
 
 .team-list-item {
   background-color: #fff;
   border-radius: 0 0 4px 4px;
-  width: calc((100% - 24px * 3) / 4);
+  width: 264px;
   box-shadow:
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16),
@@ -51,6 +68,7 @@
 
 .team-socials-list {
   display: flex;
+  justify-content: center;
   gap: 24px;
 }
 
